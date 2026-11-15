@@ -244,7 +244,7 @@ export const LearningModal: React.FC<LearningModalProps> = ({
               <input
                 type="number"
                 step="0.5"
-                min="0.25"
+                min="0.5"
                 value={hoursSpent}
                 onChange={(e) => setHoursSpent(Number(e.target.value))}
                 className="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-indigo-500"
