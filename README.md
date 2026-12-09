@@ -5,6 +5,7 @@
 ## 🚀 Live
 ![Live](https://skill-pulse-sooty.vercel.app/)
 
+skillpulse architecture diagram (manukotari/skillpulse) https://share.google/Enh9Hj5biRqvE7UOA
 
 ![React](https://img.shields.io/badge/React-18%2F19-06B6D4?style=for-the-badge&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript&logoColor=white)
