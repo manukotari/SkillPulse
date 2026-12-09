@@ -2,8 +2,6 @@
 
 **A daily task, learning curve, and upskill tracker for developers — with built-in screen-capture proof-of-work and a real-time analytics dashboard.**
 
-## 🚀 Live
-![Live](https://skill-pulse-sooty.vercel.app/)
 
 skillpulse architecture diagram (manukotari/skillpulse) https://share.google/Enh9Hj5biRqvE7UOA
 
